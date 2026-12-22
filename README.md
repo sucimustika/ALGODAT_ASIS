@@ -21,9 +21,9 @@
 
 | 📌 Keterangan | 📝 Data |
 |:--------------|:--------|
-| **Nama** | *(Isi Nama Kamu)* |
-| **NIM** | *(Isi NIM Kamu)* |
-| **Kelas** | *(Isi Kelas Kamu)* |
+| **Nama** | *SUCI MUSTIKA RAMADHANI* |
+| **NIM** | *F1D02510093* |
+| **Kelas** | *B* |
 | **Mata Kuliah** | *Algoritma & Struktur Data (ALGODAT)* |
 
 ---
@@ -228,7 +228,7 @@ java GrafSimple
 
 ### 🙌 Terima Kasih!
 
-*Dibuat dengan ☕ dan Java oleh* **(Isi Nama Kamu)**
+*Dibuat dengan ☕ dan Java oleh* **SUCI**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f09819,100:ff512f&height=120&section=footer" alt="footer"/>
 
